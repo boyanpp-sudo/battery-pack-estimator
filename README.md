@@ -2,6 +2,10 @@
 
 A 2D battery pack layout and wiring visualizer built with Rust and `egui`, designed for non-crossing series links, intra-series busbar routing, and real-time collision checks.
 
+## Security & VirusTotal Scan
+
+![VirusTotal scan for pack-estimator-windows-x64.exe](assets/virustotal_pack_estimate.png)
+
 ## Download (Windows EXE)
 
 1. Go to **Releases** on `boyanpp-sudo/battery-pack-estimator`.
