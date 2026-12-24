@@ -1,3 +1,5 @@
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/battery-pack-estimator/)
+
 # battery-pack-estimator
 
 A 2D battery pack layout and wiring visualizer built with Rust and `egui`, designed for non-crossing series links, intra-series busbar routing, and real-time collision checks.
